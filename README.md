@@ -4,13 +4,11 @@
 
 Android Developer with 2+ years of professional experience building, modernizing, and shipping production-grade mobile applications. Currently working on enterprise and financial-services applications, with a focus on scalable architecture, modern UI development, application performance, and reliable engineering workflows.
 
-💼 **Currently:** Android Developer at **Delhivery**
-
 📱 **Specialization:** Android Development, Kotlin, Jetpack Compose & Kotlin Multiplatform
 
 🏗️ **Architecture:** MVVM, Clean Architecture & Modular Development
 
-🚀 **Product Development:** Building and publishing independent Android applications on Google Play
+🚀 **Product Development:** Building and publishing Android applications on Google Play
 
 🌱 **Exploring:** Multiplatform architecture, developer automation, and AI-assisted engineering
 
@@ -84,28 +82,9 @@ A physics-driven Android puzzle game built around a unique world-rotation mechan
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PriyanshuP20&theme=tokyonight&hide_border=true&show_icons=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PriyanshuP20&theme=tokyonight&hide_border=true&layout=compact" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=PriyanshuP20&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/priyanshu-patel-)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PriyanshuP20)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/PriyanshuP20/portfolio)
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=PriyanshuP20&icon=0&color=0" alt="Profile Views" />
-</p>
 
 ---
 
