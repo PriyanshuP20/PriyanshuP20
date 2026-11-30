@@ -1,3 +1,56 @@
+# Hi, I'm Priyanshu Patel 👋
+
+**Android Engineer | Kotlin | Jetpack Compose | Kotlin Multiplatform**
+
+Android Developer with 2+ years of professional experience building, modernizing, and shipping production-grade mobile applications. Currently working on enterprise and financial-services applications, with a focus on scalable architecture, modern UI development, application performance, and reliable engineering workflows.
+
+💼 **Currently:** Android Developer at **Delhivery**
+
+📱 **Specialization:** Android Development, Kotlin, Jetpack Compose & Kotlin Multiplatform
+
+🏗️ **Architecture:** MVVM, Clean Architecture & Modular Development
+
+🚀 **Product Development:** Building and publishing independent Android applications on Google Play
+
+🌱 **Exploring:** Multiplatform architecture, developer automation, and AI-assisted engineering
+
+📫 **Connect:** [LinkedIn](https://linkedin.com/in/priyanshu-patel-)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Nudgey — Digital Wellbeing & Focus
+A digital wellbeing application designed to help users build healthier screen habits through mindful pauses, focus sessions, missions, and progress tracking.
+
+- Local-first architecture with optional account synchronization.
+- Focus sessions, app limits, missions, and progress tracking.
+- Multiple themes and multilingual support.
+- Designed around a distraction-free, modern user experience.
+
+**Tech:** Kotlin · Jetpack Compose · SQLDelight · Firebase · Supabase
+
+[View Repository →](https://github.com/PriyanshuP20/Nudgey)
+
+### 2. Turn — Rotation-Based Puzzle Game
+A physics-driven Android puzzle game built around a unique world-rotation mechanic. Rotate the environment to manipulate gravity, move pieces, and solve increasingly challenging levels.
+
+- Hand-crafted campaign, Daily Turn, and endless gameplay.
+- Custom level editor and community-shared levels.
+- Dynamic gravity, physics-based interactions, and puzzle mechanics.
+- Integrated Google Play Billing, AdMob, and Microsoft Clarity.
+- Published on Google Play with independent release and deployment management.
+
+**Tech:** Kotlin · Android · Jetpack Compose · Firebase · Firestore · AdMob · Google Play Billing
+
+[Explore Project →](https://github.com/PriyanshuP20/Turn) · [Get it on Google Play →](https://play.google.com/store/apps/details?id=com.littlebridge.turn)
+
+---
+
+> More experiments and coursework live in my other repos — [see all →](https://github.com/PriyanshuP20?tab=repositories).
+
+---
+
 ## 🧰 Technical Skills
 
 **Languages & Mobile Development**
@@ -20,15 +73,6 @@
 ![Coroutines & Flow](https://img.shields.io/badge/Coroutines%20%26%20Flow-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-**Backend, Database & Cloud**
-
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
 
 **Testing, DevOps & Developer Tools**
 
